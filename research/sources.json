@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "親がGoogle Maps公開名・NAPを別途確認。CSVは電話・店名一致で照合済み",
+    "csvName": "割天 山かべ",
+    "weeklyHours": {
+      "日曜日の営業時間": "17:00-22:00",
+      "月曜日の営業時間": "17:00-22:00",
+      "火曜日の営業時間": "",
+      "水曜日の営業時間": "17:00-22:00",
+      "木曜日の営業時間": "17:00-22:00",
+      "金曜日の営業時間": "17:00-22:00",
+      "土曜日の営業時間": "17:00-22:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=15564898639479417832",
+    "method": "Google Maps public name and NAP directly verified in browser"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=15564898639479417832",
+    "https://tabelog.com/tokyo/A1322/A132203/13305755/",
+    "https://www.instagram.com/katsuten_yamakabe/"
+  ],
+  "photoSource": {
+    "folder": "1y7B9dBfGUl-3Po6-YhOkZh6fB0tD9jUf",
+    "hero": {
+      "driveId": "1hLb7Mbk-KD14rZpvXbjqRbppvpgT9TRx",
+      "title": "DE0C1FC6-1EBB-413C-9C50-AF9F9AD76B6A.jpeg",
+      "width": 1110,
+      "height": 1474
+    },
+    "detail": {
+      "driveId": "1ZKeyifRjpX16OwFXGXtqBVFsFM0FpijP",
+      "title": "D81FD5F5-A2EF-4897-A173-F4C732EAE5EF.jpeg",
+      "width": 1109,
+      "height": 1477
+    }
+  },
+  "omissions": [
+    "徒歩時間は投稿10分・食べログ15分と差があるためGoogle確認後の道順を優先。",
+    "コース価格は口コミ由来のため採用していない。",
+    "食べログは一般編集ページだが営業時間は店舗が2026/6更新。コース価格は口コミ由来なので不掲載。",
+    "通常営業時間はGoogle CSVを優先し日英で統一。祝日・臨時変更は来店前に予約先で確認。"
+  ],
+  "instagramDirectProfileVerified": true
+}
